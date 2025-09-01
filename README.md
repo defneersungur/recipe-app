@@ -1,0 +1,1 @@
+Flutter project for Recipe app
